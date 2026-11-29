@@ -1,1 +1,9 @@
-
+doctypehtml
+<html>
+head 
+title<my first website>
+body 
+<h1>welcome to my website </h1>
+<p>karibu kwenye website yangu</p>
+</body>
+</html>
